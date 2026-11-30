@@ -56,6 +56,9 @@ func TestWriteRIFF(t *testing.T) {
 				}
 
 				w.Write(buf)
+				if chunk.ChunkSize%2 == 1 {
+					w.Write([]byte{0})
+				}
 			})
 		}
 
