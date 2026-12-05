@@ -1,3 +1,3 @@
 module github.com/youpy/go-riff
 
-go 1.26.3
+go 1.17
